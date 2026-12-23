@@ -128,6 +128,6 @@ IBM Telco Customer Churn dataset from Kaggle.
 
 ## Author
 
-**Saksham Dudeja**  
-B.Tech Computer Science Engineering — Hindu College of Engineering  
-[LinkedIn](https://linkedin.com/in/saksham-dudeja) | [GitHub](https://github.com/skshmdudeja)
+**Alok Kumar**
+
+[GitHub](https://github.com/alok-kumar-2005)
