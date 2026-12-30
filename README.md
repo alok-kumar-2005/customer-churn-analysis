@@ -4,17 +4,17 @@
 
 ## Project Overview
 
-An end-to-end data analysis project investigating customer churn patterns for a fictional telecom company, NexWave Telecommunications. The project identifies key churn drivers, quantifies revenue at risk, and delivers three data-backed retention recommendations for business stakeholders.
+An end-to-end data analysis project investigating customer churn patterns for a fictional telecom company, NexWave Telecommunications. The project identifies key churn drivers, quantifies revenue at risk, and develops retention recommendations for business stakeholders.
 
 **Tools Used:** Python, SQL (PostgreSQL), Power BI  
-**Dataset:** IBM Telco Customer Churn — 7,032 customers, 21 features  
+**Dataset:** IBM Telco Customer Churn — 7,043 source records; 7,032 records used in analysis after handling 11 missing TotalCharges values, 21 features  
 **Project Type:** Exploratory Data Analysis, Business Intelligence, Dashboard Reporting
 
 ---
 
 ## Business Problem
 
-NexWave is losing 1 in 4 customers every year. With a churn rate of 26.58% and $139,130 in monthly revenue at risk, the business needed to understand:
+In the analyzed dataset, approximately 1 in 4 customers had churned. With a churn rate of 26.58% and $139,130 in monthly revenue at risk, the business needed to understand:
 - Who is churning and why?
 - Which customer segments are highest risk?
 - What actions can reduce churn?
